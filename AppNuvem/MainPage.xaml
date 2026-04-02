@@ -1,4 +1,4 @@
-﻿<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="AppNuvem.MainPage"
              BackgroundColor="{DynamicResource PageBackgroundColor}">
@@ -6,7 +6,7 @@
     <StackLayout Padding="20" Spacing="30">
 
         <Frame BackgroundColor="{DynamicResource PrimaryColor}" Padding="20" CornerRadius="15" HasShadow="True">
-            <Label Text="TRABALHO DE DASHBOARD" 
+            <Label Text="Precicion-Tech" 
                    HorizontalTextAlignment="Center" 
                    TextColor="{DynamicResource TextOnPrimary}" 
                    FontSize="36"
@@ -16,10 +16,10 @@
 
         <Frame BackgroundColor="{DynamicResource EntryBackground}" Padding="15" CornerRadius="10" HasShadow="True">
             <StackLayout Spacing="10">
-                <Label Text="Total Produzido: " FontSize="18" FontAttributes="Bold"/>
+                <Label Text="Total Produzido: " FontSize="18" FontAttributes="Bold" TextColor="Black"/>
                 <Label x:Name="lblTotalProduzido" Text="0" FontSize="20" FontAttributes="Bold" TextColor="{DynamicResource SuccessColor}"/>
 
-                <Label Text="Taxa de Perda: " FontSize="18" FontAttributes="Bold"/>
+                <Label Text="Taxa de Perda: " FontSize="18" FontAttributes="Bold" TextColor="Black"/>
                 <Label x:Name="lblTaxaPerda" Text="0%" FontSize="20" FontAttributes="Bold" TextColor="OrangeRed"/>
             </StackLayout>
         </Frame>
