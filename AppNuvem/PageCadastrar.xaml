@@ -1,0 +1,48 @@
+﻿<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppNuvemMobile.PageCadastrarMaquina"
+             Title="Cadastro de Produção"
+             BackgroundColor="{DynamicResource PageBackgroundColor}">
+
+    <ScrollView>
+        <StackLayout Orientation="Vertical" Padding="20" Spacing="20">
+
+            <Label Text="ID da Máquina" FontAttributes="Bold" TextColor="{DynamicResource TextColor}"/>
+            <Frame Padding="0" CornerRadius="10" BackgroundColor="{DynamicResource EntryBackground}" HasShadow="False">
+                <Entry x:Name="txtMaquinaId" Placeholder="Ex: 1" Keyboard="Numeric"
+                       TextColor="{DynamicResource TextColor}" />
+            </Frame>
+
+            <Label Text="Peças Boas" FontAttributes="Bold" TextColor="{DynamicResource TextColor}"/>
+            <Frame Padding="0" CornerRadius="10" BackgroundColor="{DynamicResource EntryBackground}" HasShadow="False">
+                <Entry x:Name="txtPecasBoas" Placeholder="Quantidade de peças boas" Keyboard="Numeric"
+                       TextColor="{DynamicResource TextColor}" />
+            </Frame>
+
+            <Label Text="Peças Defeituosas" FontAttributes="Bold" TextColor="{DynamicResource TextColor}"/>
+            <Frame Padding="0" CornerRadius="10" BackgroundColor="{DynamicResource EntryBackground}" HasShadow="False">
+                <Entry x:Name="txtPecasDefeituosas" Placeholder="Quantidade de peças defeituosas" Keyboard="Numeric"
+                       TextColor="{DynamicResource TextColor}" />
+            </Frame>
+
+            <Label Text="Status" FontAttributes="Bold" TextColor="{DynamicResource TextColor}"/>
+            <Frame Padding="0" CornerRadius="10" BackgroundColor="{DynamicResource EntryBackground}" HasShadow="False">
+                <Picker x:Name="pickerStatus" TextColor="{DynamicResource TextColor}">
+                    <Picker.Items>
+                        <x:String>Operando</x:String>
+                        <x:String>Parada</x:String>
+                    </Picker.Items>
+                </Picker>
+            </Frame>
+
+            <Button Text="CADASTRAR" 
+                    x:Name="btnCadastrar"
+                    BackgroundColor="{DynamicResource PrimaryColor}" 
+                    TextColor="{DynamicResource TextOnPrimary}" 
+                    FontAttributes="Bold"
+                    CornerRadius="12"
+                    Clicked="btnCadastrar_Clicked"/>
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

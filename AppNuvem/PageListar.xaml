@@ -1,0 +1,70 @@
+﻿<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppNuvem.PageListar"
+             Title="Registros de Produção"
+             BackgroundColor="{DynamicResource PageBackgroundColor}">
+
+    <StackLayout Padding="15" Spacing="15">
+
+        <Label Text="Registros de Produção"
+               FontSize="32"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="{DynamicResource TextColor}"/>
+
+        <ListView x:Name="lsvRegistros" 
+                  HasUnevenRows="True"
+                  SeparatorVisibility="None"
+                  BackgroundColor="{DynamicResource ListBackground}"
+                  ItemSelected="lsvRegistros_ItemSelected">
+
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <Frame Padding="0" HasShadow="True" Margin="0,5" CornerRadius="12" BackgroundColor="{DynamicResource CardBackground}">
+
+                            <StackLayout Spacing="0">
+
+                                <BoxView HeightRequest="6" 
+                                         BackgroundColor="{Binding CorTaxa}" />
+
+                                <StackLayout Padding="15" Spacing="8">
+
+                                    <Label Text="{Binding maquina_id, StringFormat='Máquina: {0}'}"
+                                           FontAttributes="Bold" FontSize="Medium"
+                                           TextColor="{DynamicResource TextColor}" />
+
+                                    <StackLayout Orientation="Horizontal" Spacing="15">
+                                        <Label Text="{Binding pecas_boas, StringFormat='Boas: {0}'}"
+                                               TextColor="Green"
+                                               FontAttributes="Bold"/>
+                                        <Label Text="{Binding pecas_defeituosas, StringFormat='Defeituosas: {0}'}"
+                                               TextColor="Red"
+                                               FontAttributes="Bold"/>
+                                        <Label Text="{Binding TotalPecas, StringFormat='Total: {0}'}"
+                                               TextColor="{DynamicResource TextColor}"
+                                               FontAttributes="Bold"/>
+                                    </StackLayout>
+
+                                    <StackLayout Orientation="Horizontal" Spacing="10" VerticalOptions="Center">
+                                        <Label Text="{Binding TaxaPerda, StringFormat='Perda: {0:F1}%'}"
+                                               TextColor="{Binding CorTaxa}"
+                                               FontAttributes="Bold"/>
+                                        <Label Text="{Binding status}" FontAttributes="Bold" TextColor="DarkBlue"/>
+                                    </StackLayout>
+
+                                </StackLayout>
+                            </StackLayout>
+
+                        </Frame>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+    </StackLayout>
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="+" x:Name="btnNovo" Priority="0" Order="Primary" Clicked="btnNovo_Clicked" />
+    </ContentPage.ToolbarItems>
+</ContentPage>

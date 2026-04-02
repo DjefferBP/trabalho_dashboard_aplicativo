@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Application xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppNuvem.App">
+    <Application.Resources>
+        <ResourceDictionary>
+
+
+            <Color x:Key="PageBackgroundColor">#F2F2F2</Color>
+            <Color x:Key="CardBackground">White</Color>
+            <Color x:Key="EntryBackground">White</Color>
+            <Color x:Key="TextColor">#1B1B1B</Color>
+            <Color x:Key="PrimaryColor">#2196F3</Color>
+            <Color x:Key="TextOnPrimary">White</Color>
+            <Color x:Key="AccentColor">OrangeRed</Color>
+            <Color x:Key="TextOnAccent">White</Color>
+            <Color x:Key="SuccessColor">ForestGreen</Color>
+            <Color x:Key="TextOnSuccess">White</Color>
+            <Color x:Key="ListBackground">#F2F2F2</Color>
+
+            <Style TargetType="ContentPage" x:Key="DarkThemePage">
+                <Setter Property="BackgroundColor" Value="#121212"/>
+            </Style>
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

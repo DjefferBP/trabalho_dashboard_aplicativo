@@ -1,0 +1,49 @@
+﻿<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppNuvem.PageUpDel"
+             Title="ATUALIZAR / EXCLUIR"
+             BackgroundColor="{DynamicResource PageBackgroundColor}">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+
+            <Label Text="ID do Registro" FontAttributes="Bold" TextColor="{DynamicResource TextColor}" />
+            <Frame Padding="0" CornerRadius="10" BackgroundColor="{DynamicResource EntryBackground}" HasShadow="False">
+                <Entry x:Name="txtId" Keyboard="Numeric" TextColor="{DynamicResource TextColor}" />
+            </Frame>
+
+            <Label Text="ID da Máquina" FontAttributes="Bold" TextColor="{DynamicResource TextColor}" />
+            <Frame Padding="0" CornerRadius="10" BackgroundColor="{DynamicResource EntryBackground}" HasShadow="False">
+                <Entry x:Name="txtMaquinaId" Keyboard="Numeric" TextColor="{DynamicResource TextColor}" />
+            </Frame>
+
+            <Label Text="Peças Boas" FontAttributes="Bold" TextColor="{DynamicResource TextColor}" />
+            <Frame Padding="0" CornerRadius="10" BackgroundColor="{DynamicResource EntryBackground}" HasShadow="False">
+                <Entry x:Name="txtPecasBoas" Keyboard="Numeric" TextColor="{DynamicResource TextColor}" />
+            </Frame>
+
+            <Label Text="Peças Defeituosas" FontAttributes="Bold" TextColor="{DynamicResource TextColor}" />
+            <Frame Padding="0" CornerRadius="10" BackgroundColor="{DynamicResource EntryBackground}" HasShadow="False">
+                <Entry x:Name="txtPecasDefeituosas" Keyboard="Numeric" TextColor="{DynamicResource TextColor}" />
+            </Frame>
+
+            <Label Text="Status" FontAttributes="Bold" TextColor="{DynamicResource TextColor}" />
+            <Frame Padding="0" CornerRadius="10" BackgroundColor="{DynamicResource EntryBackground}" HasShadow="False">
+                <Picker x:Name="pickerStatus" TextColor="{DynamicResource TextColor}">
+                    <Picker.Items>
+                        <x:String>Operando</x:String>
+                        <x:String>Parada</x:String>
+                    </Picker.Items>
+                </Picker>
+            </Frame>
+
+            <StackLayout Orientation="Horizontal" Spacing="10">
+                <Button Text="ATUALIZAR" x:Name="btnAtualizar"
+                BackgroundColor="{DynamicResource PrimaryColor}" TextColor="{DynamicResource TextOnPrimary}" FontAttributes="Bold" HorizontalOptions="FillAndExpand" Clicked="btnAtualizar_Clicked" />
+                <Button Text="EXCLUIR" x:Name="btnExcluir"
+                BackgroundColor="{DynamicResource AccentColor}" TextColor="{DynamicResource TextOnAccent}" FontAttributes="Bold" HorizontalOptions="FillAndExpand" Clicked="btnExcluir_Clicked" />
+            </StackLayout>
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

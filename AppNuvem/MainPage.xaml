@@ -1,0 +1,55 @@
+﻿<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppNuvem.MainPage"
+             BackgroundColor="{DynamicResource PageBackgroundColor}">
+
+    <StackLayout Padding="20" Spacing="30">
+
+        <Frame BackgroundColor="{DynamicResource PrimaryColor}" Padding="20" CornerRadius="15" HasShadow="True">
+            <Label Text="TRABALHO DE DASHBOARD" 
+                   HorizontalTextAlignment="Center" 
+                   TextColor="{DynamicResource TextOnPrimary}" 
+                   FontSize="36"
+                   FontAttributes="Bold"/>
+        </Frame>
+
+
+        <Frame BackgroundColor="{DynamicResource EntryBackground}" Padding="15" CornerRadius="10" HasShadow="True">
+            <StackLayout Spacing="10">
+                <Label Text="Total Produzido: " FontSize="18" FontAttributes="Bold"/>
+                <Label x:Name="lblTotalProduzido" Text="0" FontSize="20" FontAttributes="Bold" TextColor="{DynamicResource SuccessColor}"/>
+
+                <Label Text="Taxa de Perda: " FontSize="18" FontAttributes="Bold"/>
+                <Label x:Name="lblTaxaPerda" Text="0%" FontSize="20" FontAttributes="Bold" TextColor="OrangeRed"/>
+            </StackLayout>
+        </Frame>
+
+        <StackLayout Orientation="Horizontal" HorizontalOptions="Center" Spacing="25">
+            <Button Text="+" 
+                    BackgroundColor="{DynamicResource PrimaryColor}" 
+                    FontAttributes="Bold" 
+                    FontSize="36" 
+                    x:Name="btnCadastrar" 
+                    Clicked="btnCadastrar_Clicked" 
+                    TextColor="{DynamicResource TextOnPrimary}"
+                    WidthRequest="80" HeightRequest="80" CornerRadius="40"/>
+
+            <Button Text="SAIR" 
+                    BackgroundColor="{DynamicResource AccentColor}" 
+                    FontAttributes="Bold" 
+                    x:Name="btnSair" 
+                    TextColor="{DynamicResource TextOnAccent}" 
+                    Clicked="btnSair_Clicked"
+                    WidthRequest="80" HeightRequest="80" CornerRadius="40"/>
+
+            <Button Text="LISTAR" 
+                    BackgroundColor="{DynamicResource SuccessColor}" 
+                    FontAttributes="Bold" 
+                    x:Name="btnListar" 
+                    Clicked="btnListar_Clicked" 
+                    TextColor="{DynamicResource TextOnSuccess}" 
+                    WidthRequest="80" HeightRequest="80" CornerRadius="40"/>
+        </StackLayout>
+
+    </StackLayout>
+</ContentPage>
